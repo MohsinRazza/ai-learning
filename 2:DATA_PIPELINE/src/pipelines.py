@@ -11,6 +11,8 @@ from src.preprocessing import (
     find_cats_in_data,
     handle_feature_selection,
 )
+
+
 def data_pipeline(
     data,
     BASE_DATAPATH=None,
@@ -61,4 +63,3 @@ def data_pipeline(
         "Couldn't Save the Results, Please provide BASE_DATAPATH & filename"
     )
     return X, y
-

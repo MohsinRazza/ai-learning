@@ -11,4 +11,4 @@ X, y = transformer_pipeline(
     feature_selection_threshold=0,
 )
 
-print(y)
+print(X)
